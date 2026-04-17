@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Calc | DCIT 26</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="glass-wrapper">
+      <header>
+        <h1>Shonnie Salamera<span></span></h1>
+        <p class="subtitle">A Laboratory Activity</p>
+      </header>
+
+      <main class="calculator">
+        <div class="display-area">
+          <div id="previous-op"></div>
+          <div id="display">0</div>
+        </div>
+
+        <div class="keypad">
+          <button class="btn btn-util" onclick="clearDisplay()">AC</button>
+          <button class="btn btn-util" onclick="deleteLast()">DEL</button>
+          <button class="btn btn-op" onclick="appendToDisplay('/')">÷</button>
+          <button class="btn btn-op" onclick="appendToDisplay('*')">×</button>
+
+          <button class="btn" onclick="appendToDisplay('7')">7</button>
+          <button class="btn" onclick="appendToDisplay('8')">8</button>
+          <button class="btn" onclick="appendToDisplay('9')">9</button>
+          <button class="btn btn-op" onclick="appendToDisplay('-')">−</button>
+
+          <button class="btn" onclick="appendToDisplay('4')">4</button>
+          <button class="btn" onclick="appendToDisplay('5')">5</button>
+          <button class="btn" onclick="appendToDisplay('6')">6</button>
+          <button class="btn btn-op" onclick="appendToDisplay('+')">+</button>
+
+          <button class="btn" onclick="appendToDisplay('1')">1</button>
+          <button class="btn" onclick="appendToDisplay('2')">2</button>
+          <button class="btn" onclick="appendToDisplay('3')">3</button>
+          <button class="btn btn-equals" onclick="calculate()">=</button>
+
+          <button class="btn btn-zero" onclick="appendToDisplay('0')">0</button>
+          <button class="btn" onclick="appendToDisplay('.')">.</button>
+        </div>
+      </main>
+
+      <section class="info-card">
+        <h3>User Guide</h3>
+        <ul>
+          <li>
+            <strong>Operations:</strong> Standard arithmetic supported (+, -, *,
+            /).
+          </li>
+          <li>
+            <strong>Keyboard:</strong> Press the buttons to interact with the calculator.
+          </li>
+          <li><strong>Reset:</strong> Fun fact: Press 'AC' to wipe all data.</li>
+        </ul>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
